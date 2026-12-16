@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<aiml version="1.0.1">
+
+    <!-- GREETING -->
+    <category>
+        <pattern>HI</pattern>
+        <template>
+            Hello! Welcome to P.E.S. Modern College of Engineering.
+            How can I help you today?
+        </template>
+    </category>
+
+    <category>
+        <pattern>HELLO</pattern>
+        <template>
+            Hi there! How can I assist you with your college enquiries?
+        </template>
+    </category>
+
+    <category>
+        <pattern>GOOD MORNING</pattern>
+        <template>
+            Good morning! Welcome to the College Enquiry Chatbot.
+            How may I help you?
+        </template>
+    </category>
+
+    <!-- COLLEGE INFORMATION -->
+    <category>
+        <pattern>WHAT IS THE NAME OF THE COLLEGE</pattern>
+        <template>
+            The college is Progressive Education Society's Modern College of Engineering, Pune.
+        </template>
+    </category>
+
+    <category>
+        <pattern>WHERE IS THE COLLEGE LOCATED</pattern>
+        <template>
+            The college is located in Pune, Maharashtra.
+        </template>
+    </category>
+
+    <category>
+        <pattern>WHAT CAN YOU DO</pattern>
+        <template>
+            I can help you with college information, available programmes
+            and fee details. Ask me your question!
+        </template>
+    </category>
+
+    <!-- COURSES -->
+    <category>
+        <pattern>WHICH COURSES ARE AVAILABLE</pattern>
+        <template>
+            The fee structure document contains information about
+            Engineering, MBA, ME and MCA programmes.
+        </template>
+    </category>
+
+    <category>
+        <pattern>DO YOU OFFER MCA</pattern>
+        <template>
+            Yes, the college fee structure includes the MCA programme.
+        </template>
+    </category>
+
+    <category>
+        <pattern>DO YOU OFFER MBA</pattern>
+        <template>
+            Yes, the college fee structure includes the MBA programme.
+        </template>
+    </category>
+
+    <category>
+        <pattern>DO YOU OFFER ENGINEERING</pattern>
+        <template>
+            Yes, the college fee structure includes Engineering programmes.
+        </template>
+    </category>
+
+    <category>
+        <pattern>DO YOU OFFER ME</pattern>
+        <template>
+            Yes, the college fee structure includes the ME programme.
+        </template>
+    </category>
+
+    <!-- FEE DETAILS -->
+    <category>
+        <pattern>WHAT IS THE MCA FEES</pattern>
+        <template>
+            According to the 2026-27 fee structure, the total MCA fee is Rs. 1,25,540.
+        </template>
+    </category>
+
+    <category>
+        <pattern>WHAT IS THE MBA FEES</pattern>
+        <template>
+            According to the 2026-27 fee structure, the total MBA fee is Rs. 1,19,717.
+        </template>
+    </category>
+
+    <category>
+        <pattern>WHAT IS THE ENGINEERING FEES</pattern>
+        <template>
+            According to the 2026-27 fee structure, the total Engineering fee is Rs. 1,27,342.
+        </template>
+    </category>
+
+    <category>
+        <pattern>WHAT IS THE ME FEES</pattern>
+        <template>
+            According to the 2026-27 fee structure, the total ME fee is Rs. 64,049.
+        </template>
+    </category>
+
+    <category>
+        <pattern>WHAT IS THE FEE STRUCTURE</pattern>
+        <template>
+            I have fee information for Engineering, MBA, ME and MCA
+            for the academic year 2026-27. Which programme's fees
+            would you like to know?
+        </template>
+    </category>
+
+    <!-- THANK YOU -->
+    <category>
+        <pattern>THANK YOU</pattern>
+        <template>
+            You're welcome! I am happy to help you.
+        </template>
+    </category>
+
+    <category>
+        <pattern>BYE</pattern>
+        <template>
+            Goodbye! Thank you for using the College Enquiry Chatbot.
+        </template>
+    </category>
+
+</aiml>
